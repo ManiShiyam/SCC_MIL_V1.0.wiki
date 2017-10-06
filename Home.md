@@ -3,6 +3,7 @@ Welcome to the Sub-category-classifiers-for-Multiple-Instance-Learning wiki!
 If you are using this code please cite one of the following papers.
 If you have any questions regarding this code feel free to contact siyam@eng.jfn.ac.lk
 
+`
 @Article{sm2017_TMI,
   Title                    = {Sub-Category Classifiers for Multiple-Instance Learning and its Application to Retinal Nerve Fiber Layer Visibility Classification},
   Author                   = {Siyamalan Manivannan and Caroline Cobb and Stephen Burgess and Emanuele Trucco},
@@ -18,6 +19,6 @@ If you have any questions regarding this code feel free to contact siyam@eng.jfn
   Year                     = {2016},
   URL                      = {http://cvip.computing.dundee.ac.uk/papers/smanivannan_miccai_2016.pdf}
 }
-
+`
 
 
